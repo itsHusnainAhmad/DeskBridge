@@ -258,12 +258,48 @@
       <li><a href="#top">Back to top</a></li>
     </ul>
   </div>
-  <p class="count">This website counts visits without cookies. The app counts nothing.</p>
+  <p class="count">This website counts your visit only if you allow it. The app counts nothing. <button data-count-ask>Change your choice</button></p>
   <p class="wordmark" aria-hidden="true">DeskBridge</p>
 </footer>
 <script src="scene.js"></script>
-<!-- Vercel Web Analytics: page views only, no cookies -->
-<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)}</script>
-<script defer src="/_vercel/insights/script.js"></script>
+<div class="ask-count" role="region" aria-label="Visit counting" hidden>
+  <p>May we count your visit with Google Analytics? It uses cookies.</p>
+  <div><button data-count="yes">Allow</button><button data-count="no">No thanks</button></div>
+</div>
+<script>
+// Google Analytics loads only after the visitor allows it, and only on the real site.
+(function () {
+  var ID = 'GTM-587FRSZ2', KEY = 'count-visits', bar = document.querySelector('.ask-count'), loaded = false;
+  function saved() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
+  function load() {
+    if (loaded || location.hostname !== 'deskbridge-app.vercel.app') return;
+    loaded = true;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { dataLayer.push(arguments); };
+    gtag('set', { allow_google_signals: false, allow_ad_personalization_signals: false });
+    gtag('js', new Date());
+    var s = document.createElement('script');
+    s.async = true; s.src = 'https://www.googletagmanager.com/gtm.js?id=' + ID;
+    document.head.appendChild(s);
+  }
+  function forget() {
+    document.cookie.split('; ').forEach(function (c) {
+      var name = c.split('=')[0];
+      if (/^_ga/.test(name)) document.cookie = name + '=; path=/; max-age=0';
+    });
+  }
+  bar.addEventListener('click', function (e) {
+    var answer = e.target.getAttribute('data-count');
+    if (!answer) return;
+    try { localStorage.setItem(KEY, answer); } catch (err) {}
+    bar.hidden = true;
+    if (answer === 'yes') return load();
+    forget();
+    if (loaded) location.reload(); // the only way to unload a running script
+  });
+  document.querySelector('[data-count-ask]').addEventListener('click', function () { bar.hidden = false; bar.querySelector('button').focus(); });
+  if (saved() === 'yes') load(); else if (!saved()) bar.hidden = false;
+})();
+</script>
 </body>
 </html>
