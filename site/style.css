@@ -116,6 +116,7 @@ details p{position:absolute;z-index:1;right:35px;width:calc(clamp(290px,25vw,370
 footer{padding:clamp(56px,7vw,120px) var(--gap) 0;overflow:hidden}
 .cols{display:grid;grid-template-columns:minmax(0,1.9fr) repeat(3,auto);gap:36px clamp(36px,5.5vw,100px)}
 .cols ul{list-style:none;margin:0;padding:0;display:grid;gap:.55em;align-content:start;font-size:1.15rem}.cols a{text-decoration-thickness:2px;text-underline-offset:.2em}.cols li a:not(:hover){text-decoration:none}
+.count{margin:clamp(36px,4vw,64px) 0 0;font-size:1rem;color:#ffe0c7}
 .made{margin:0;font-size:clamp(1.8rem,3vw,3.1rem);font-weight:700;letter-spacing:-.035em;line-height:1.08;max-width:9em}.made a{color:#ff8a35}
 .wordmark{margin:clamp(40px,5vw,90px) 0 -.2em -.045em;color:var(--orange);font-size:19.2vw;font-weight:800;letter-spacing:-.06em;line-height:1;white-space:nowrap}
 @media (max-width:1000px){nav>div a:not(.pill){display:none}}
