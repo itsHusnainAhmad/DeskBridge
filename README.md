@@ -105,6 +105,10 @@ The tests in `test/` start real copies of the app and use a folder for their scr
 | `site/` | The website. After a change in `site/src/`, run `npm install` in `promo/` once, then `bash site/build.sh` |
 | `promo/` | The product film: drawn in code with Three.js, music synthesised in Python |
 
+## Contributing
+
+Bug reports, ideas and pull requests are welcome. Start with [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## Licence
 
 [MIT](LICENSE). Made by **Husnain Ahmad**, [husnainahmad.vercel.app](https://husnainahmad.vercel.app).
