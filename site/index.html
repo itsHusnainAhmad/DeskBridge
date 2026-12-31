@@ -285,7 +285,9 @@
   function forget() {
     document.cookie.split('; ').forEach(function (c) {
       var name = c.split('=')[0];
-      if (/^_ga/.test(name)) document.cookie = name + '=; path=/; max-age=0';
+      if (!/^_ga/.test(name)) return;
+      document.cookie = name + '=; path=/; max-age=0';
+      document.cookie = name + '=; path=/; max-age=0; domain=' + location.hostname;
     });
   }
   bar.addEventListener('click', function (e) {
@@ -298,7 +300,8 @@
     if (loaded) location.reload(); // the only way to unload a running script
   });
   document.querySelector('[data-count-ask]').addEventListener('click', function () { bar.hidden = false; bar.querySelector('button').focus(); });
-  if (saved() === 'yes') load(); else if (!saved()) bar.hidden = false;
+  if (saved() === 'yes') load(); else forget();
+  if (!saved()) bar.hidden = false;
 })();
 </script>
 </body>
