@@ -9,7 +9,10 @@
   <a href="https://deskbridge-app.vercel.app"><b>Website</b></a>
 </p>
 
-![A laptop and a phone showing the same desktop](site/img/poster.jpg)
+<p align="center">
+  <a href="https://deskbridge-app.vercel.app/film.mp4"><img src="promo/film.webp" width="800" alt="The DeskBridge film: a phone connects to a laptop at home, controls it, and shares sound, files and chat"></a>
+</p>
+<p align="center"><a href="https://deskbridge-app.vercel.app/film.mp4"><b>Watch the one-minute film with sound</b></a></p>
 
 ## What it does
 
