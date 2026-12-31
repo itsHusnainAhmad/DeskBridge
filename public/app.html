@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; media-src 'self' blob:">
+<title>DeskBridge</title>
+<link rel="stylesheet" href="app.css">
+<body>
+<main>
+  <section class="mine">
+    <h1>This PC</h1>
+    <p class="hint">Give these to someone you trust to let them in.</p>
+    <span class="label">Your ID</span>
+    <button id="id" class="big" title="Copy ID"></button>
+    <span class="label">One-time password</span>
+    <div class="row"><button id="password" class="big small" title="Copy password"></button><button id="renew" class="quiet">New</button></div>
+    <button id="copyBoth">Copy ID and password</button>
+    <p id="address" class="hint"></p>
+    <p id="problem" class="bad" role="alert"></p>
+    <div class="brand">Made by Husnain Ahmad<button id="site">husnainahmad.vercel.app</button></div>
+  </section>
+  <section class="other">
+    <h2>Connect to another PC</h2>
+    <form id="connect"><input id="target" aria-label="ID or IP address" placeholder="ID or IP address" autocomplete="off" spellcheck="false"><input id="targetPw" aria-label="Password" placeholder="Password" autocomplete="off" spellcheck="false"><button id="go">Connect</button></form>
+    <p class="hint">Copied a message with the ID and password? Paste it in either box and both fill in.</p>
+    <p id="connectError" class="bad" role="alert"></p>
+    <div id="recent"></div>
+    <button id="back" hidden></button>
+    <h2>Connected to this PC</h2>
+    <div id="sessions"></div>
+    <div id="chat" hidden>
+      <div id="log" aria-live="polite"></div>
+      <form id="chatForm"><input id="chatText" aria-label="Message" placeholder="Message" autocomplete="off"><button>Send</button><button type="button" id="sendFile" class="quiet">Send file</button><input type="file" id="file" multiple hidden></form>
+      <p id="fileStatus" class="hint"></p>
+    </div>
+  </section>
+  <section class="settings">
+    <details><summary>What visitors can do</summary><div id="perms"></div></details>
+    <details><summary>Second screen</summary><p id="second" class="hint"></p></details>
+    <details><summary>Access without asking</summary>
+      <p class="hint">Anyone with this password can connect while you are away. Use at least 10 characters.</p>
+      <form id="unattended"><input id="unattendedPw" type="password" aria-label="Permanent password" autocomplete="new-password"><button>Save</button><button type="button" id="unattendedOff" class="quiet">Turn off</button></form>
+      <p id="unattendedState" class="hint"></p></details>
+    <details><summary>Connect over the internet</summary>
+      <p class="hint">On the same Wi-Fi nothing is needed. Other networks use this relay, which only introduces the two PCs. Both PCs need the same address.</p>
+      <form id="relay"><input id="relayUrl" aria-label="Relay address" placeholder="wss://your-relay.example" spellcheck="false"><button>Save</button></form>
+      <p id="relayState" class="hint"></p></details>
+  </section>
+</main>
+<dialog id="ask"><h2 id="askName"></h2><p>They will see your screen. Access follows your "What visitors can do" settings.</p>
+  <div class="row"><button id="deny" class="quiet">Decline</button><button id="allow">Allow</button></div></dialog>
+<script src="../shared/invite.js"></script><script src="link.js"></script><script src="app.js"></script>
+</body></html>

@@ -1,0 +1,20 @@
+node_modules/
+dist/
+.wrangler/
+.claude/
+.vercel/
+# The Android signing key. Whoever has it can publish fake updates.
+signing/
+*.jks
+*.keystore
+.env*
+# Made by the film scripts
+promo/*.mp4
+promo/*.wav
+# Helpers for one developer's machine
+phone-install.ps1
+phone-qr.js
+test-in-sandbox.wsb
+video/
+# Shows a real computer name
+promo/shots/phone-ask.png

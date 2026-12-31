@@ -1,0 +1,63 @@
+{
+  "name": "deskbridge",
+  "productName": "DeskBridge",
+  "version": "0.6.1",
+  "description": "Free remote desktop for Windows and Android",
+  "main": "src/main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test test/core.test.js",
+    "relay": "node relay/server.js",
+    "dist": "electron-builder --win nsis"
+  },
+  "dependencies": {
+    "koffi": "^3.6.0",
+    "ws": "^8.23.4"
+  },
+  "devDependencies": {
+    "electron": "^45.8.3",
+    "electron-builder": "^26.18.0",
+    "qrcode": "^1.5.4"
+  },
+  "author": "Husnain Ahmad",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/itsHusnainAhmad/DeskBridge.git"
+  },
+  "build": {
+    "appId": "app.deskbridge",
+    "productName": "DeskBridge",
+    "files": [
+      "src/**",
+      "public/**",
+      "shared/**"
+    ],
+    "asarUnpack": [
+      "**/koffi/**",
+      "**/@koromix/**"
+    ],
+    "electronLanguages": [
+      "en-US"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "build/icon.png"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "artifactName": "DeskBridge-Setup-${version}.${ext}"
+    },
+    "copyright": "Copyright (c) 2026 Husnain Ahmad",
+    "electronFuses": {
+      "runAsNode": false,
+      "enableNodeOptionsEnvironmentVariable": false,
+      "enableNodeCliInspectArguments": false,
+      "onlyLoadAppFromAsar": true,
+      "enableEmbeddedAsarIntegrityValidation": true
+    }
+  },
+  "homepage": "https://husnainahmad.vercel.app"
+}

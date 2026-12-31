@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src ws: wss:; media-src 'self' blob:">
+<title>DeskBridge</title>
+<link rel="stylesheet" href="viewer.css">
+<body>
+<video id="screen" autoplay playsinline tabindex="0" hidden></video>
+<form id="login">
+  <h1 id="label"></h1>
+  <label for="password">Password shown on that PC</label>
+  <input id="password" type="password" autocomplete="off" autofocus>
+  <button id="go">Connect</button>
+  <button id="leave" type="button">Back</button>
+  <p id="status" role="status"></p>
+</form>
+<nav id="bar" hidden>
+  <button id="home">Home</button>
+  <select id="displays" aria-label="Screen"></select>
+  <select id="quality" aria-label="Quality"><option value="sharp">Sharp text</option><option value="smooth">Smooth motion</option></select>
+  <button id="sound">Mute sound</button><button id="sendFile">Send file</button><button id="chatToggle">Chat</button>
+  <span id="phone" hidden><button data-key="AppSwitch">Recents</button><button data-key="MetaLeft">Phone home</button><button data-key="Escape">Phone back</button></span>
+  <button id="viewonly" hidden>View only: turn on control</button>
+  <button id="full">Full screen</button><button id="end">Disconnect</button>
+  <input id="file" type="file" multiple hidden>
+</nav>
+<aside id="chat" hidden><div id="log" aria-live="polite"></div><form id="chatForm"><input id="chatText" aria-label="Message" placeholder="Message" autocomplete="off"><button>Send</button></form></aside>
+<p id="note" role="status"></p>
+<script src="../shared/auth.js"></script><script src="../shared/invite.js"></script><script src="link.js"></script><script src="viewer.js"></script>
+</body></html>

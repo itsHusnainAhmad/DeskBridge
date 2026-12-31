@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DeskBridge: free remote desktop for Windows and Android</title>
+<meta name="description" content="See, hear and control your PC from your phone, or your phone from your PC. Free, open source, no account. By Husnain Ahmad.">
+<meta name="author" content="Husnain Ahmad">
+<meta name="theme-color" content="#ff6a00">
+<meta property="og:title" content="DeskBridge: your PC, in your hand">
+<meta property="og:description" content="Free remote desktop for Windows and Android. Open source, no account.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://deskbridge-app.vercel.app/">
+<meta property="og:image" content="https://deskbridge-app.vercel.app/img/poster.jpg">
+<meta property="og:image:width" content="1920">
+<meta property="og:image:height" content="1080">
+<meta property="og:image:alt" content="A laptop and a phone showing the same desktop">
+<link rel="canonical" href="https://deskbridge-app.vercel.app/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png">
+<link rel="preload" href="bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<body>
+<a class="skip" href="#download">Skip to download</a>
+<nav aria-label="Main">
+  <a class="name" href="#top"><span class="mark" aria-hidden="true"></span>DeskBridge</a>
+  <div><a href="#features">Features</a><a href="#security">Security</a><a href="#data">Your data</a><a href="#faq">Questions</a><a class="pill" href="#download">Download</a></div>
+</nav>
+
+<main id="top">
+<div class="story">
+  <div class="rail" aria-hidden="true"><div class="stage"><canvas></canvas><span data-label="relay">The relay introduces them, then steps aside</span><span data-label="direct">Screen, sound, touch and files go straight across</span><span data-label="ours" class="dark">Our relay</span><span data-label="google" class="dark">Google’s address server</span></div></div>
+
+  <section class="orange hero" data-chapter="hero"><div class="say">
+    <h1>Your PC, in your hand.</h1>
+    <div class="low">
+      <p>See, hear and control your computer from your phone, or your phone from your computer. Free, open source, and there is no account to make.</p>
+      <div class="get">
+        <a class="button" href="https://github.com/itsHusnainAhmad/DeskBridge/releases/latest/download/DeskBridge-Setup.exe">Download for Windows<small>Windows 10 or 11, 113 MB</small></a>
+        <a class="button second" href="https://github.com/itsHusnainAhmad/DeskBridge/releases/latest/download/DeskBridge.apk">Download for Android<small>Android 8 or newer, 11 MB</small></a>
+      </div>
+      <p class="try">Try it: move over either screen, and the pointer moves on both.</p>
+    </div>
+  </div></section>
+
+  <section class="paper" data-chapter="copy" id="connect"><div class="say">
+    <h2>1. Copy</h2>
+    <p>Open DeskBridge on the computer you want to reach and press “Copy ID and password”. Both go into one message, ready for WhatsApp, email or a note to yourself.</p>
+  </div></section>
+  <section class="paper" data-chapter="paste"><div class="say">
+    <h2>2. Paste</h2>
+    <p>Paste that message on the other device. The ID and the password find their own fields, so there is nothing to type and nothing to mistype.</p>
+  </div></section>
+  <section class="paper" data-chapter="allow"><div class="say">
+    <h2>3. Allow</h2>
+    <p>The computer shows who is asking and waits for you. Nobody sees anything until you press Allow. After that the connection stays until one of you presses Disconnect.</p>
+  </div></section>
+
+  <section class="orange" data-chapter="pc"><div class="say">
+    <h2>Forgot a file at home? Go and get it.</h2>
+    <p>The whole Windows desktop fits on the phone. Drag to move the pointer, tap to click, hold for a right click, pinch to zoom in on small text, and bring up the keyboard when you need to type.</p>
+    <p>The sound comes along too, so a video on the PC plays on the phone.</p>
+  </div></section>
+  <section class="ink" data-chapter="phone"><div class="say">
+    <h2>Use your phone with a mouse and keyboard.</h2>
+    <p>Open the phone in a window on your PC. Click to tap, drag to swipe, and type long messages on real keys. Back, Home and Recents have their own buttons.</p>
+    <p>Answer a message without picking the phone up.</p>
+  </div></section>
+  <section class="orange" data-chapter="people"><div class="say">
+    <h2>Three people, one PC.</h2>
+    <p>Bring in two classmates or your whole small team. Each person has their own switches: let one of them control the mouse while the others only watch, and turn files, clipboard or sound off for anyone, at any moment.</p>
+  </div></section>
+  <section class="ink" data-chapter="path"><div class="say">
+    <h2>Nothing takes the long way round.</h2>
+    <p>Your devices talk to each other directly. Our relay is only asked one thing: where is the other device? Once they have met, your screen never passes through it.</p>
+    <p><a href="#security">The five gates in between</a></p>
+  </div></section>
+</div>
+
+<section class="soft film" id="film">
+  <h2>One minute. Press play.</h2>
+  <div class="machine">
+    <div class="lid">
+      <video id="player" playsinline preload="none" poster="img/poster.jpg" aria-label="DeskBridge product film, one minute, music only"></video>
+      <button class="start" aria-label="Play the film"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.2v15.6a1 1 0 0 0 1.5.86l13-7.8a1 1 0 0 0 0-1.72l-13-7.8A1 1 0 0 0 7 4.2z"/></svg></button>
+    </div>
+    <div class="deck" role="group" aria-label="Jump to a scene"><button data-at="0">At home</button><button data-at="13.5">Copy, paste</button><button data-at="22.7">Allow</button><button data-at="26.8">PC on phone</button><button data-at="33.8">Phone on PC</button><button data-at="39.5">Sound</button><button data-at="43.8">Files, chat</button><button data-at="47.9">Three people</button></div>
+  </div>
+</section>
+
+<section class="paper play" id="features">
+  <div class="hold"><h2>Go on, try the features.</h2>
+  <div class="acts">
+    <article class="on" data-act="control">
+      <h3><button aria-expanded="true">Control</button></h3>
+      <div class="demo orange"><div class="pcs"><img src="shots/desktop-files.webp" alt="" width="1280" height="720" loading="lazy"><i class="cur"></i></div><div class="pad" aria-hidden="true">Drag here<b class="tip"></b></div>
+        <p>The phone becomes a touchpad: tap to click, hold for a right click, two fingers to scroll and zoom. Between two PCs, your own mouse and keyboard work as usual.</p></div>
+    </article>
+    <article data-act="sound">
+      <h3><button aria-expanded="false">Sound</button></h3>
+      <div class="demo ink"><div class="wave" aria-hidden="true"></div><button class="chip" data-mute aria-pressed="false">Mute sound</button>
+        <p>Hear the computer on the phone, or the phone on the computer (from Android 10). The microphone is never opened.</p></div>
+    </article>
+    <article data-act="files">
+      <h3><button aria-expanded="false">Files</button></h3>
+      <div class="demo soft"><div class="hand"><div class="box"><b>Your PC</b><button class="file" data-file>Thesis chapter 4<small>2.4 MB, click to send</small></button></div><div class="box tall"><b>Phone</b><span data-got>Downloads</span></div></div>
+        <p>Send files both ways while you are connected. They land in Downloads, in a DeskBridge folder.</p></div>
+    </article>
+    <article data-act="chat">
+      <h3><button aria-expanded="false">Chat</button></h3>
+      <div class="demo deep"><div class="talk" aria-live="polite"><span class="them">I am in. Which file was it?</span><span class="me">Thesis chapter 4, in Documents</span><span class="them">Found it. Sending it over.</span><span class="me">Got it, thank you!</span></div><form class="write"><input aria-label="Message" placeholder="Write a message" maxlength="80" autocomplete="off"><button>Send</button></form>
+        <p>Talk to the person on the other side without a second app. Copied text crosses over too: copy on one device, paste on the other.</p></div>
+    </article>
+    <article data-act="screens">
+      <h3><button aria-expanded="false">Screens</button></h3>
+      <div class="demo orange"><div class="mons"><button aria-pressed="true" data-mon="desktop"><img src="shots/desktop.webp" alt="First monitor" width="1280" height="720" loading="lazy"></button><button aria-pressed="false" data-mon="desktop-files"><img src="shots/desktop-files.webp" alt="Second monitor" width="1280" height="720" loading="lazy"></button><div class="onphone"><img src="shots/desktop.webp" alt="What the phone shows" width="1280" height="720" loading="lazy"></div></div>
+        <p>Pick a monitor and it opens on your phone. With the free <a href="https://github.com/VirtualDrivers/Virtual-Display-Driver">Virtual Display Driver</a>, a phone or a second PC becomes an extra monitor.</p></div>
+    </article>
+    <article data-act="away">
+      <h3><button aria-expanded="false">Away</button></h3>
+      <div class="demo ink"><div class="door"><button role="switch" aria-checked="false" data-away><span>Access without asking</span><i></i></button><strong data-state>Someone at the PC has to press Allow.</strong></div>
+        <p>Set a permanent password of at least 10 characters to reach your own PC when nobody is home. It is off until you turn it on.</p></div>
+    </article>
+  </div>
+</div></section>
+
+<div class="story">
+  <div class="rail" aria-hidden="true"></div>
+  <section class="ink" data-chapter="gates" id="security"><div class="say">
+    <h2>Five gates before anyone sees your screen.</h2>
+    <ol class="gate">
+      <li class="on"><h3>1. A puzzle</h3><p>The computer sends a random number that is used once and never again.</p></li>
+      <li><h3>2. A proof, not the password</h3><p>Your device mixes the password with that number and sends only the result. The password itself stays with you.</p></li>
+      <li><h3>3. A check on the keys</h3><p>The proof also covers the encryption keys. If anyone in the middle swaps one, our relay included, it no longer fits.</p></li>
+      <li><h3>4. Your permission</h3><p>Even the right password only gets as far as a question on your screen. You press Allow, or you do not.</p></li>
+      <li><h3>5. Encryption, all the way</h3><p>From here on, screen, sound, touch, chat and files are encrypted from one device to the other, with the same technology video calls in web browsers use.</p></li>
+    </ol>
+  </div></section>
+  <section class="orange" data-chapter="attack"><div class="say">
+    <h2>Now try to break in.</h2>
+    <p>Pick an attack. We ran every one of these against version 0.6.1.</p>
+    <div class="chips" data-attacks>
+      <button data-kind="guess" data-say="Five guesses are checked. Then the door locks for a minute, even if the sixth guess is right.">Guess the password</button>
+      <button data-kind="replay" data-say="Refused. A recorded login does not fit the next random number.">Replay a login</button>
+      <button data-kind="swap" data-say="Refused before anything is shown. The proof does not match the swapped key.">Swap the key</button>
+      <button data-kind="website" data-say="No answer. Websites cannot talk to the app behind your back.">Use a website</button>
+      <button data-kind="flood" data-say="400 connections, and at most 64 stay. Idle ones are dropped and the app carries on.">Flood it</button>
+      <button data-kind="junk" data-say="Ignored. Junk messages and broken addresses do not stop it.">Send junk</button>
+      <button data-kind="name" data-say="Shown as plain text. Code in a device name does not run.">Hide code in a name</button>
+      <button data-kind="steal" data-say="Refused. An ID belongs to the device that registered it.">Steal an ID</button>
+    </div>
+    <p class="result" aria-live="polite"></p>
+    <p class="fine">Our own tests, not an outside audit. <a href="https://github.com/itsHusnainAhmad/DeskBridge/blob/main/test/security.js">Run them yourself</a></p>
+  </div></section>
+  <section class="paper" data-chapter="data" id="data"><div class="say">
+    <h2>Follow your data.</h2>
+    <p>No account, no ads and no analytics in the app. Pick something and see where it goes.</p>
+    <div class="chips" data-routes>
+      <button data-route="direct" data-say="Straight to the other device, encrypted." data-kept="Nothing.">Screen and sound</button>
+      <button data-route="direct" data-say="Straight to the other device, encrypted." data-kept="The file, in the receiver’s Downloads folder.">Files</button>
+      <button data-route="direct" data-say="Straight to the other device, encrypted." data-kept="No chat history. Copied text stays on the other clipboard until something replaces it.">Chat and clipboard</button>
+      <button data-route="proof" data-say="Nowhere. Only a proof is sent." data-kept="If you set a permanent password, your PC stores a key made from it, encrypted by Windows.">Password</button>
+      <button data-route="id" data-say="To our relay, so others can find you." data-kept="The relay keeps the ID with a random code that proves it is yours.">Device ID</button>
+      <button data-route="relay" data-say="Through the relay to the other device, while you connect." data-kept="Nothing on the relay.">Device name</button>
+      <button data-route="ip" data-say="To the other device, our relay on Cloudflare, and a Google server that tells your device its public address." data-kept="Nothing by DeskBridge. Cloudflare and Google have their own policies.">IP address</button>
+      <button data-route="stay" data-say="Nowhere." data-kept="On your device only: your switches, and the last five devices on a PC or the last one on a phone.">Settings</button>
+    </div>
+    <dl class="result" aria-live="polite"><dt>Where it goes</dt><dd data-goes></dd><dt>What is kept</dt><dd data-kept></dd></dl>
+  </div></section>
+</div>
+
+<section class="deep" id="faq">
+  <h2><span class="big">Ask on the PC. Read it on the phone.</span><span class="little">Ask away.</span></h2>
+  <div class="ask">
+    <div class="win">
+      <div class="tabs" role="tablist" aria-label="Topics"><button role="tab" id="t0" aria-controls="g0" aria-selected="true">Before you start</button><button role="tab" id="t1" aria-controls="g1" aria-selected="false">Connecting</button><button role="tab" id="t2" aria-controls="g2" aria-selected="false">Staying safe</button><button role="tab" id="t3" aria-controls="g3" aria-selected="false">Problems</button><button role="tab" id="t4" aria-controls="g4" aria-selected="false">What it cannot do</button><button role="tab" id="t5" aria-controls="g5" aria-selected="false">What Android asks</button></div>
+      <div class="list">
+        <input class="seek" type="search" aria-label="Search the questions" placeholder="Search the questions" autocomplete="off">
+      <div role="tabpanel" id="g0" aria-labelledby="t0">
+        <details name="faq"><summary>Is it really free?</summary><p>Yes. There is no paid version, no time limit and no ads. The code is open under the MIT licence, so anyone may use it, change it and share it.</p></details>
+        <details name="faq"><summary>Do I need an account?</summary><p>No. Each device gets a nine-digit ID the first time you open the app. That is all.</p></details>
+        <details name="faq"><summary>Which devices does it work on?</summary><p>PCs with 64-bit Windows 10 or 11, and phones or tablets with Android 8 or newer. Phone sound needs Android 10.</p></details>
+        <details name="faq"><summary>Do both devices need DeskBridge?</summary><p>Yes, on both sides. It is a real app, not a web page, and that is why it can control the mouse, play sound and receive files.</p></details>
+        <details name="faq"><summary>Will it feel slow?</summary><p>That depends mostly on your network. On our own test laptop, three viewers at once each received about 21 pictures a second at full HD. Good Wi-Fi or a cable on the computer’s side helps the most.</p></details>
+      </div>
+      <div role="tabpanel" id="g1" aria-labelledby="t1" hidden>
+        <details name="faq"><summary>Does it work when the two devices are far apart?</summary><p>Yes, over the internet, as long as at least one of the two networks accepts direct connections. Most home connections do. Some mobile networks do not, and then the connection fails.</p></details>
+        <details name="faq"><summary>Can I reach my own PC when nobody is at home?</summary><p>Yes. On that PC open “Access without asking” and set a permanent password. Keep the PC on, awake and with DeskBridge running.</p></details>
+        <details name="faq"><summary>When does the password change?</summary><p>Every time DeskBridge starts, and whenever you press New. Changing it does not disconnect people who are already in. To remove someone, press Disconnect.</p></details>
+        <details name="faq"><summary>It says “That computer is offline”</summary><p>The other device is off, asleep, has no internet, or DeskBridge is not running there. On a phone, check that sharing is on.</p></details>
+        <details name="faq"><summary>It says “Too many wrong passwords”</summary><p>Someone typed a wrong password five times. Wait one minute and try again. Copying and pasting the message avoids this.</p></details>
+      </div>
+      <div role="tabpanel" id="g2" aria-labelledby="t2" hidden>
+        <details name="faq"><summary>Someone on the phone asked me to install this. Is that normal?</summary><p>No. Hang up. Banks, the police, Microsoft and delivery companies do not ask for remote access to your device. Only share your ID and password with someone you know and called yourself.</p></details>
+        <details name="faq"><summary>What can a person do once I allow them?</summary><p>By default they can see the screen, use the mouse and keyboard, hear the sound, share the clipboard and exchange files. Switch any of these off under “What visitors can do”, or for one person while they are connected.</p></details>
+        <details name="faq"><summary>Can the maker of DeskBridge see my screen?</summary><p>No. The screen does not pass through the relay, and it is encrypted between the two devices.</p></details>
+        <details name="faq"><summary>How do I throw someone out?</summary><p>Press Disconnect next to their name. Then press New to get a new password, so the old one no longer works.</p></details>
+        <details name="faq"><summary>Where do I report a security problem?</summary><p>On GitHub, open the repository’s Security page and choose “Report a vulnerability”. Please do not post it publicly first.</p></details>
+      </div>
+      <div role="tabpanel" id="g3" aria-labelledby="t3" hidden>
+        <details name="faq"><summary>Windows says it protected my PC</summary><p>Windows shows this for apps without a paid certificate. If you downloaded DeskBridge from this page, choose “More info”, then “Run anyway”.</p></details>
+        <details name="faq"><summary>Android asks about unknown apps</summary><p>DeskBridge is not in the Play Store. Allow your browser to install apps, open the downloaded file again, then turn that permission back off if you like.</p></details>
+        <details name="faq"><summary>I can see the phone but not control it</summary><p>Turn on “DeskBridge remote control” in Settings, Accessibility. If Android says “Restricted setting”, open the app info page for DeskBridge, tap the three dots and choose “Allow restricted settings”. A few phones do not show that option.</p></details>
+        <details name="faq"><summary>There is no sound from the phone</summary><p>Check that the phone has Android 10 or newer, then press “Start sharing” again and allow audio recording. Some apps do not let their sound be shared.</p></details>
+        <details name="faq"><summary>How do I remove it?</summary><p>Uninstall it like any other app: Settings, Apps on Windows, or hold the icon on Android.</p></details>
+      </div>
+      <div role="tabpanel" id="g4" aria-labelledby="t4" hidden>
+        <details name="faq"><summary>Does it work on every network?</summary><p>No. Some mobile and office networks block direct connections. If both sides are on networks like that, they may not reach each other. Solving this needs a paid server in the middle, and DeskBridge does not have one.</p></details>
+        <details name="faq"><summary>Can I control administrator windows?</summary><p>Not normally. Windows keeps them, and the “Do you want to allow this app” prompt, out of reach unless you start DeskBridge as administrator.</p></details>
+        <details name="faq"><summary>Why is the screen black in some phone apps?</summary><p>Banking apps, calls and some video apps do not let Android share their screen or sound. DeskBridge cannot change that.</p></details>
+        <details name="faq"><summary>Is there a version for iPhone, Mac or Linux?</summary><p>No, only Windows and Android.</p></details>
+        <details name="faq"><summary>Can it wake a sleeping computer?</summary><p>No. Set the PC to stay awake if you want to reach it later.</p></details>
+      </div>
+      <div role="tabpanel" id="g5" aria-labelledby="t5" hidden>
+        <details name="faq"><summary>Why does it want to capture my screen?</summary><p>Because that is what you are sharing. Android asks each time you start, and without it there is nothing to show.</p></details>
+        <details name="faq"><summary>Why does it need Accessibility?</summary><p>Only if you want others to control the phone. It lets DeskBridge tap and type for them. You can turn it off again whenever you like.</p></details>
+        <details name="faq"><summary>Why does it ask to record audio?</summary><p>Android files the sound of your apps under this name. DeskBridge uses it for that and does not open the microphone.</p></details>
+        <details name="faq"><summary>Why does it want to send notifications?</summary><p>So you always see that a connection is open, and can end it from there.</p></details>
+      </div>
+      <p class="none" role="status" hidden>No question matches that. Try another word, or <a href="https://github.com/itsHusnainAhmad/DeskBridge/issues">ask it on GitHub</a>.</p>
+      </div>
+    </div>
+    <div class="handset"><strong data-asked aria-hidden="true"></strong><button class="more">Next question</button></div>
+  </div>
+</section>
+
+<div class="story">
+  <div class="rail" aria-hidden="true"></div>
+  <section class="orange" data-chapter="end" id="download"><div class="say">
+    <h2>Two screens. One DeskBridge.</h2>
+    <p>Install it on both devices. Version 0.6.1, free and open source.</p>
+    <div class="get">
+      <a class="button" href="https://github.com/itsHusnainAhmad/DeskBridge/releases/latest/download/DeskBridge-Setup.exe">Download for Windows<small>64-bit Windows 10 or 11, 113 MB</small></a>
+      <a class="button second" href="https://github.com/itsHusnainAhmad/DeskBridge/releases/latest/download/DeskBridge.apk">Download for Android<small>Android 8 or newer, 11 MB</small></a>
+    </div>
+    <p class="fine">Check your download against the <a href="https://github.com/itsHusnainAhmad/DeskBridge/releases/latest">release checksums</a>, or build it from the <a href="https://github.com/itsHusnainAhmad/DeskBridge">source code</a>.</p>
+  </div></section>
+</div>
+</main>
+
+<footer class="ink">
+  <div class="cols">
+    <p class="made">Designed and built by <a href="https://husnainahmad.vercel.app">Husnain Ahmad</a></p>
+    <ul>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#security">Security</a></li>
+      <li><a href="#data">Your data</a></li>
+      <li><a href="#faq">Questions</a></li>
+    </ul>
+    <ul>
+      <li><a href="https://github.com/itsHusnainAhmad/DeskBridge">Source code</a></li>
+      <li><a href="https://github.com/itsHusnainAhmad/DeskBridge/releases">All versions</a></li>
+      <li><a href="https://github.com/itsHusnainAhmad/DeskBridge/issues">Report a problem</a></li>
+      <li><a href="https://github.com/itsHusnainAhmad/DeskBridge/blob/main/LICENSE">MIT licence</a></li>
+    </ul>
+    <ul>
+      <li><a href="https://husnainahmad.vercel.app">husnainahmad.vercel.app</a></li>
+      <li><a href="https://www.linkedin.com/in/itshusnainahmad/">LinkedIn</a></li>
+      <li><a href="#top">Back to top</a></li>
+    </ul>
+  </div>
+  <p class="wordmark" aria-hidden="true">DeskBridge</p>
+</footer>
+<script src="scene.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+<resources>
+    <string name="control_about">Lets a person you have allowed tap, swipe and type on this phone while you are sharing its screen. It does nothing when you are not sharing.</string>
+    <color name="dark">#1A110C</color>
+    <style name="App" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorAccent">#FF6A00</item>
+        <item name="android:windowBackground">@color/dark</item>
+    </style>
+</resources>
